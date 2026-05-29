@@ -1,0 +1,62 @@
+[
+  {
+    "name": "RADIO MELODIA",
+    "info": "TEL: 70710821",
+    "site": "http://melodia.au",
+    "url": "http://s18.myradiostream.com:4476/listen.mp3"
+  },
+  {
+    "name": "RADIO ENA",
+    "info": "TEL: XXXXXX",
+    "site": "http://radioena.com.au",
+    "url": "http://netradio.live24.gr/athinaradio"
+  },
+  {
+    "name": "SKY 100.7",
+    "info": "GREEK RADIO",
+    "site": "sky.com",
+    "url": "http://live.skyradio.gr:80/stream"
+  },
+  {
+    "name": "ERT Kosmos",
+    "info": "GREECE",
+    "site": "ert.gr",
+    "url": "http://radiostreaming.ert.gr/ert-kosmos"
+  },
+  {
+    "name": "ERT Proto",
+    "info": "GREECE",
+    "site": "ert.gr",
+    "url": "http://radiostreaming.ert.gr/ert-proto"
+  },
+  {
+    "name": "Melodia FM",
+    "info": "GREECE",
+    "site": "melodia.gr",
+    "url": "http://stream.melodia.gr/melodia"
+  },
+  {
+    "name": "Athens DeeJay",
+    "info": "GREECE",
+    "site": "athensdj.gr",
+    "url": "http://stream.athensdj.gr/stream"
+  },
+  {
+    "name": "Sfera FM",
+    "info": "GREECE",
+    "site": "sfera.gr",
+    "url": "http://sfera.live24.gr/sfera"
+  },
+  {
+    "name": "Real FM",
+    "info": "GREECE",
+    "site": "realfm.gr",
+    "url": "http://realfm.live24.gr/realfm"
+  },
+  {
+    "name": "Rock FM",
+    "info": "GREECE",
+    "site": "rockfm.gr",
+    "url": "http://rockfm.live24.gr/rockfm"
+  }
+]
